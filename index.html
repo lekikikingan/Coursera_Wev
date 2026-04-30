@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My University</title>
+</head>
+
+<body>
+    <main>
+        <!-- 
+        1. Why do we need id? because it allows us to create a link to this element, example: <a href="#main">Back to top</a>
+        2. what if we want to link to this element from another page? We would use the same id in the href attribute
+         example: <a href="index.html#main">Back to top</a>
+        3. If without id, we would not be able to link to this element and we would have to scroll down to find it, which is not user-friendly
+         -->
+
+        <h1 id="main">The University of FPT</h1>
+        <!-- 
+    1. What is div? div is a container element that is used to group together other elements. It does not have any semantic meaning, but it can be used to apply styles or to create a layout.
+    example: <div class="gallery">...</div>, where we can apply styles to the gallery class to make it look better.
+    2. Why is this case div used? because it allows us to group together the about and quick facts sections, which are related to each other, and we can apply styles to them as a whole.    
+    -->
+        <div>
+            <h2>About</h2>
+            <p>The University of FPT is a leading institution in Vietnam, known for its excellence in education and
+                research.</p>
+        </div>
+        <div>
+            <h2>Quick Facts</h2>
+            <h3>Famous majors</h3>
+            <ul>
+                <li>Computer Science</li>
+                <li>Engineering</li>
+                <li>Business Administration</li>
+                <li>Medicine</li>
+            </ul>
+
+            <a href="https://daihoc.fpt.edu.vn/">
+                <h3>Official Website</h3>
+            </a>
+            <h3>The Locations of the University</h3>
+            <ol>
+                <li>Hanoi Campus</li>
+                <li>Ho Chi Minh City Campus</li>
+                <li>Da Nang Campus</li>
+            </ol>
+        </div>
+
+        <div class="gallery">
+            <h2>Gallery</h2>
+            <!-- for each photo: node caption under the photo 
+       example: <figure>
+                    <img src="image/DN fpt.jpeg" alt="University of Da Nang" width="200">
+                    <figcaption>University of Da Nang</figcaption>
+                </figure> 
+       -->
+            <figure>
+                <img src="image/DN fpt.jpeg" alt="University of Da Nang" width="200">
+                <figcaption>University of Da Nang</figcaption>
+            </figure>
+            <figure>
+                <img src="image/fpt HN.jpeg" alt="University of Ha Noi" width="200">
+                <figcaption>University of Ha Noi</figcaption>
+            </figure>
+            <figure>
+                <img src="image/HCM fpt.jpg" alt="University of Ho Chi Minh" width="200">
+                <figcaption>University of Ho Chi Minh</figcaption>
+            </figure>
+        </div>
+
+        <a href="#main" class="back">Back to top</a>
+    </main>
+
+</body>
+
+</html>
